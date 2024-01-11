@@ -51,7 +51,18 @@ Guided by the CHIPS Alliance and Linux Foundation
 
 ## Steps to be followed for running SV design code and Testbench in Verilator
 
-1) Simple addition 
+# Step 1
+ 
+SV design code and testbench code is written in Verilator
+
+Simple addition is taken as an example
 
 ![Screenshot from 2024-01-11 11-44-46](https://github.com/Sameekshapu/Verilator/assets/109358747/29de13c6-f209-42d1-918f-15b0d60d91a2)
 
+![Screenshot from 2024-01-11 11-45-04](https://github.com/Sameekshapu/Verilator/assets/109358747/c5d4114d-1a6d-4470-b51e-0cf0a5c33a96)
+
+# Step 2
+
+To run the above testbench follow the two below commands
+
+Command 1:
