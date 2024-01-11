@@ -4,7 +4,7 @@ Welcome to the Verilator wiki!!
 VErilator is a open source tool which converts verilog(hardware description language) to a cycle-accurate behavioral model in C++ or System C.  
 
 
-## How does Verilog works? 
+## How does Verilator works? 
 1. Accepts Verilog or SystemVerilog
 2. Performs lint code-quality checks
 3. Compiles into multithreaded C++, or SystemC
