@@ -28,9 +28,14 @@ Verilator has typically similar or better performance versus the closed-source V
 
 * Wide industry and academic deployment
 * Out-of-the-box support from Arm and RISC-V vendor IP
+
+Note:
+ 	
 Community Driven & Openly Licensed
 
-        Guided by the [CHIPS Alliance](https://chipsalliance.org/) and [Linux Foundation](https://www.linuxfoundation.org/)
+Guided by the CHIPS Alliance and Linux Foundation
+
+
 
 
 
