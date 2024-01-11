@@ -14,6 +14,8 @@ Verilator is invoked with parameters similar to GCC or Synopsys's VCS.
 
 It "Verilates" the specified Verilog or SystemVerilog code by reading it, performing lint checks, and optionally inserting assertion checks and coverage-analysis points. 
 
+
+
 It outputs single- or multithreaded .cpp and .h files, the "Verilated" code.
 
 ## Performance Comparision of Verilator with other simulators
@@ -43,3 +45,13 @@ Guided by the CHIPS Alliance and Linux Foundation
 
 
 ![image](https://github.com/Sameekshapu/Verilator/assets/109358747/2260b038-b8cf-4037-ae0d-a536e6622a73)
+
+
+## Verilator example with detailed steps
+
+## Steps to be followed for running SV design code and Testbench in Verilator
+
+1) Simple addition 
+
+![Screenshot from 2024-01-11 11-44-46](https://github.com/Sameekshapu/Verilator/assets/109358747/29de13c6-f209-42d1-918f-15b0d60d91a2)
+
