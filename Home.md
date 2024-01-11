@@ -17,8 +17,8 @@ It "Verilates" the specified Verilog or SystemVerilog code by reading it, perfor
 
 
 It outputs single- or multithreaded .cpp and .h files, the "Verilated" code.
-
-## Performance Comparision of Verilator with other simulators
+ ##
+Performance Comparision of Verilator with other simulators
 
 Verilator does not directly translate Verilog HDL to C++ or SystemC. Rather, Verilator compiles your code into a much faster optimized and optionally thread-partitioned model, which is in turn wrapped inside a C++/SystemC module. 
 
